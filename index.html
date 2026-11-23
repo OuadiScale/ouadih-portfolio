@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ouadih El Aoumari — Diseño, webs, redes sociales e IA</title>
+  <meta name="description" content="Ouadih El Aoumari, emprendedor y creativo en Málaga. Diseño gráfico desde 2016, desarrollo web, edición de vídeo, redes sociales y automatizaciones con IA." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="dark" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ouadih El Aoumari — Crear es imaginar y convertirlo en realidad." />
+  <meta property="og:description" content="Redes sociales · Desarrollo web · Automatizaciones IA. Málaga." />
+  <meta property="og:image" content="assets/img/og.jpg" />
+  <meta property="og:locale" content="es_ES" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600&family=Inter+Tight:wght@200;300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero.webp" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <!-- Ambiente: foco de luz, orbes difuminados y grano -->
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav-inner glass">
+      <a href="#top" class="brand" aria-label="Inicio">
+        <span class="brand-name"><b>Ouadih</b> El Aoumari</span>
+      </a>
+      <nav class="nav-links" aria-label="Principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajos">Trabajos</a>
+        <a href="#logofolio">Logofolio</a>
+        <a href="#identidades">Identidades</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="https://wa.me/34677351731?text=Hola%20Ouadih%2C%20he%20visto%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo." target="_blank" rel="noopener" class="btn btn-light btn-sm nav-cta">Hablemos</a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu glass" id="mobile-menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#logofolio">Logofolio</a>
+      <a href="#identidades">Identidades</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="spotlight" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker reveal"><b>Ouadih</b> El Aoumari <span>25 años · Málaga</span></p>
+          <h1 class="hero-title reveal" style="--d:.08s">
+            <span class="line"><span class="w-strong">Crear</span> <span class="w-light">es imaginar</span></span>
+            <span class="line"><span class="w-light">y convertirlo en</span></span>
+            <span class="line"><span class="w-strong">realidad.</span></span>
+          </h1>
+          <ul class="hero-tags reveal" style="--d:.16s">
+            <li><b>Redes</b> sociales</li>
+            <li><b>Desarrollo</b> web</li>
+            <li><b>Automatizaciones</b> IA</li>
+          </ul>
+          <div class="hero-actions reveal" style="--d:.24s">
+            <a href="#trabajos" class="btn btn-light">Ver trabajos</a>
+            <a href="https://wa.me/34677351731?text=Hola%20Ouadih%2C%20he%20visto%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo." target="_blank" rel="noopener" class="btn btn-glass">Hablemos <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <figure class="hero-photo reveal" style="--d:.1s">
+          <img src="assets/img/hero.webp" width="1600" height="1614" alt="Retrato de perfil de Ouadih El Aoumari en blanco y negro" fetchpriority="high" />
+        </figure>
+      </div>
+      <a href="#manifiesto" class="scroll-cue" aria-label="Bajar"><span></span></a>
+    </section>
+
+    <!-- MARQUESINA -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Redes sociales</span><i></i><span>Desarrollo web</span><i></i><span>Automatizaciones IA</span><i></i><span>Diseño gráfico</span><i></i><span>Branding</span><i></i><span>Edición de vídeo</span><i></i><span>Dashboards</span><i></i>
+        <span>Redes sociales</span><i></i><span>Desarrollo web</span><i></i><span>Automatizaciones IA</span><i></i><span>Diseño gráfico</span><i></i><span>Branding</span><i></i><span>Edición de vídeo</span><i></i><span>Dashboards</span><i></i>
+      </div>
+    </div>
+
+    <!-- MANIFIESTO (las palabras se iluminan al hacer scroll) -->
+    <section class="manifesto" id="manifiesto">
+      <div class="container">
+        <p class="eyebrow reveal">Lo que hago</p>
+        <p class="manifesto-text" data-words>
+          Desde 2016 convierto ideas en marcas, webs y contenido. Hoy ayudo a negocios locales y marcas personales a crecer en redes sociales, con webs que convierten y con inteligencia artificial que ahorra horas. Sin humo. Con resultados.
+        </p>
+      </div>
+    </section>
+
+    <!-- CIFRAS -->
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat reveal"><span class="stat-num" data-count="2016" data-plain>2016</span><span class="stat-label">Diseñando desde</span></div>
+        <div class="stat reveal" style="--d:.06s"><span class="stat-num"><span data-count="10">10</span>+</span><span class="stat-label">Años creando</span></div>
+        <div class="stat reveal" style="--d:.12s"><span class="stat-num" data-count="3">3</span><span class="stat-label">Marcas propias</span></div>
+        <div class="stat reveal" style="--d:.18s"><span class="stat-num"><span data-count="30">30</span>+</span><span class="stat-label">Clientes satisfechos</span></div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Servicios</p>
+          <h2 class="section-title reveal" style="--d:.06s">Todo lo que una marca<br /><span class="dim">necesita para crecer.</span></h2>
+        </header>
+
+        <div class="bento">
+          <article class="tile tile-xl reveal" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></div>
+            <p class="tile-kicker">Marxcel · Agencia de marketing</p>
+            <h3>Redes sociales</h3>
+            <p>Estrategia, contenido y gestión de redes para negocios locales y marcas personales. Lo que publicas, cuándo y por qué.</p>
+            <div class="tile-visual tile-visual-feed" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </article>
+
+          <article class="tile tile-xl reveal" style="--d:.06s" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="15" rx="3"/><path d="M2.5 8.5h19"/><path d="m9.5 12.5-2 2 2 2M14.5 12.5l2 2-2 2"/></svg></div>
+            <p class="tile-kicker">Sorix · Diseño web</p>
+            <h3>Desarrollo web</h3>
+            <p>Webs rápidas, modernas y adaptadas a cualquier pantalla, pensadas para generar clientes. Framer, Lovable y código.</p>
+            <div class="tile-visual tile-visual-browser" aria-hidden="true"><span></span><span></span><span></span><b></b></div>
+          </article>
+
+          <article class="tile reveal" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <p class="tile-kicker">Ethery AI</p>
+            <h3>Automatizaciones IA</h3>
+            <p>Agentes y flujos que atienden, captan y organizan por ti.</p>
+          </article>
+
+          <article class="tile reveal" style="--d:.06s" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 16 9 5 9-5"/><path d="m3 12 9 5 9-5"/></svg></div>
+            <p class="tile-kicker">Desde 2016</p>
+            <h3>Diseño gráfico y branding</h3>
+            <p>Logos e identidades visuales con carácter y coherencia.</p>
+          </article>
+
+          <article class="tile reveal" style="--d:.12s" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="13" height="14" rx="3"/><path d="m15.5 10 6-3.5v11l-6-3.5"/></svg></div>
+            <p class="tile-kicker">Reels y anuncios</p>
+            <h3>Edición de vídeo</h3>
+            <p>Piezas con ritmo que retienen y cuentan algo.</p>
+          </article>
+
+          <article class="tile reveal" style="--d:.18s" data-spot>
+            <div class="tile-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg></div>
+            <p class="tile-kicker">Producto</p>
+            <h3>Dashboards a medida</h3>
+            <p>Paneles para gestionar clientes, proyectos y facturación.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARCAS -->
+    <section class="section section-tight" id="marcas">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Mis marcas</p>
+          <h2 class="section-title reveal" style="--d:.06s">Tres agencias.<br /><span class="dim">Una misma forma de trabajar.</span></h2>
+        </header>
+        <div class="brands">
+          <article class="brand-card reveal" data-spot>
+            <span class="brand-word brand-word-marxcel">MARXCEL</span>
+            <p class="brand-role">Agencia de marketing</p>
+            <p>Redes sociales para negocios locales y marcas personales: estrategia, contenido y crecimiento.</p>
+            <span class="brand-link brand-link-muted">Málaga · España</span>
+          </article>
+          <a class="brand-card reveal" style="--d:.06s" href="https://sorixagency.framer.website/" target="_blank" rel="noopener" data-spot>
+            <span class="brand-word brand-word-sorix">Sorix</span>
+            <p class="brand-role">Agencia de diseño web</p>
+            <p>Webs profesionales que marcan la diferencia y generan resultados reales.</p>
+            <span class="brand-link">sorixagency.framer.website <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="brand-card reveal" style="--d:.12s" href="https://cyan-everything-929664.framer.app/" target="_blank" rel="noopener" data-spot>
+            <span class="brand-word brand-word-ethery">ethery<span>.AI</span></span>
+            <p class="brand-role">Agencia de automatizaciones IA</p>
+            <p>Agentes de IA para pymes que quieren ahorrar tiempo y atender mejor a sus clientes.</p>
+            <span class="brand-link">Ver web <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRABAJOS -->
+    <section class="section" id="trabajos">
+      <div class="container">
+        <header class="section-head section-head-row">
+          <div>
+            <p class="eyebrow reveal">Trabajos seleccionados</p>
+            <h2 class="section-title reveal" style="--d:.06s">Webs y dashboards<br /><span class="dim">que ya están en la calle.</span></h2>
+          </div>
+          <div class="filters reveal" role="tablist" aria-label="Filtrar trabajos">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="chip" data-filter="web" role="tab" aria-selected="false">Webs</button>
+            <button class="chip" data-filter="dashboard" role="tab" aria-selected="false">Dashboards</button>
+          </div>
+        </header>
+
+        <div class="works">
+          <a class="work work-featured reveal" data-type="web" href="https://sorixagency.framer.website/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>sorixagency.framer.website</span></div>
+              <img src="assets/img/work/sorix.webp" width="1600" height="1000" loading="lazy" alt="Web de Sorix Agency" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Sorix Agency</h3><p>La web de mi agencia de diseño web.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Framer</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" data-type="web" href="https://cyan-everything-929664.framer.app/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>ethery.ai</span></div>
+              <img src="assets/img/work/ethery-web.webp" width="1600" height="1000" loading="lazy" alt="Web de Ethery AI" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Ethery AI</h3><p>Agencia de automatizaciones con IA.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Framer</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" style="--d:.06s" data-type="dashboard" href="https://ethery-aura-dash.lovable.app/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>ethery-aura-dash.lovable.app</span></div>
+              <img src="assets/img/work/ethery-dashboard.webp" width="1600" height="1000" loading="lazy" alt="Dashboard Ethery Aura" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Ethery Aura</h3><p>Panel de clientes, proyectos, facturación y calendario.</p></div>
+              <ul class="work-tags"><li>Dashboard</li><li>Lovable</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" data-type="web" href="https://www.eternalclub.es" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>eternalclub.es</span></div>
+              <img src="assets/img/work/eternal.webp" width="1600" height="1000" loading="lazy" alt="Web de Eternal Club" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Eternal Club</h3><p>Lounge y coctelería en Málaga.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Ocio</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" style="--d:.06s" data-type="web" href="https://www.lodeitto.es/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>lodeitto.es</span></div>
+              <img src="assets/img/work/lodeitto.webp" width="1600" height="1000" loading="lazy" alt="Web del restaurante Lo de Itto" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Lo de Itto</h3><p>Restaurante de comida casera en Málaga.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Restauración</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" data-type="web" href="https://pro-touch.lovable.app/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>mdinteriores</span></div>
+              <img src="assets/img/work/md-interiores.webp" width="1600" height="1000" loading="lazy" alt="Web de MD Interiores" />
+            </div>
+            <div class="work-meta">
+              <div><h3>MD Interiores</h3><p>Reformas e instalaciones en Barcelona.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Lovable</li></ul>
+            </div>
+          </a>
+
+          <a class="work reveal" style="--d:.06s" data-type="web dashboard" href="https://www.scaninavalencia.com/" target="_blank" rel="noopener">
+            <div class="window">
+              <div class="window-bar"><i></i><i></i><i></i><span>scaninavalencia.com</span></div>
+              <img src="assets/img/work/scanina.webp" width="1600" height="1000" loading="lazy" alt="Web de la Sociedad Canina de Valencia" />
+            </div>
+            <div class="work-meta">
+              <div><h3>Sociedad Canina de Valencia</h3><p>Web y área privada de socios.</p></div>
+              <ul class="work-tags"><li>Web</li><li>Dashboard</li></ul>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGOFOLIO: logos en blanco sobre negro. Para añadir uno, guarda el logo
+         en blanco (fondo transparente) en assets/img/logos/ y duplica un <figure>. -->
+    <section class="section" id="logofolio">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Logofolio</p>
+          <h2 class="section-title reveal" style="--d:.06s">Marcas que he<br /><span class="dim">dibujado desde cero.</span></h2>
+        </header>
+        <div class="logos">
+          <figure class="logo-tile reveal" data-spot>
+            <img src="assets/img/logos/sorix.webp" width="1562" height="500" alt="Logo de Sorix" loading="lazy" />
+            <figcaption><b>Sorix</b><span>Agencia de diseño web</span></figcaption>
+          </figure>
+          <figure class="logo-tile reveal" style="--d:.06s" data-spot>
+            <img src="assets/img/logos/marxcel.webp" width="1216" height="251" alt="Logo de Marxcel" loading="lazy" />
+            <figcaption><b>Marxcel</b><span>Agencia de marketing</span></figcaption>
+          </figure>
+          <figure class="logo-tile reveal" style="--d:.12s" data-spot>
+            <img src="assets/img/logos/ethery.webp" width="2769" height="500" alt="Logo de Ethery AI" loading="lazy" />
+            <figcaption><b>Ethery AI</b><span>Automatizaciones IA</span></figcaption>
+          </figure>
+          <figure class="logo-tile reveal" data-spot>
+            <img src="assets/img/logos/emtrar.webp" width="2165" height="500" alt="Logo de Emtrar Laboral" loading="lazy" />
+            <figcaption><b>Emtrar Laboral</b><span>Asesoría jurídica</span></figcaption>
+          </figure>
+          <figure class="logo-tile reveal is-compact" style="--d:.06s" data-spot>
+            <img src="assets/img/logos/gd.webp" width="452" height="332" alt="Logo GD con palmera" loading="lazy" />
+            <figcaption><b>GD</b></figcaption>
+          </figure>
+          <figure class="logo-tile reveal" style="--d:.12s" data-spot>
+            <img src="assets/img/logos/rincon.webp" width="695" height="233" alt="Logo de El Rincón de las Princesas" loading="lazy" />
+            <figcaption><b>El Rincón de las Princesas</b></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- IDENTIDADES VISUALES: portadas hechas en código con el símbolo y los colores de cada marca -->
+    <section class="section" id="identidades">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow reveal">Identidades visuales</p>
+          <h2 class="section-title reveal" style="--d:.06s">Marcas completas,<br /><span class="dim">no solo un logo.</span></h2>
+        </header>
+
+        <article class="case">
+          <div class="cover cover-emtrar reveal" role="img" aria-label="Portada de la identidad de Emtrar Laboral">
+            <svg class="emtrar-mark" viewBox="262 318 382 366" aria-hidden="true"><polygon points="434.47 577.12 434.56 577.12 434.47 577.21 400.36 611.32 639.91 611.32 605.71 577.12 605.45 577.12 605.45 547.75 571.25 547.75 571.25 577.12 468.67 577.12 468.67 518.4 605.45 518.4 605.45 484.2 468.67 484.2 468.67 425.46 571.25 425.46 571.25 452.42 605.45 452.42 605.45 406.23 620.41 391.28 419.87 391.28 434.47 405.87 434.47 484.2 266.15 484.2 266.15 518.4 434.47 518.4 434.47 577.12"/><rect x="387.45" y="322.88" width="265.02" height="34.2"/><rect x="387.45" y="645.52" width="265.02" height="34.18"/></svg>
+            <span class="cover-tag">Asesoría jurídica</span>
+            <span class="cover-tag cover-tag-r">Identidad corporativa</span>
+            <img class="cover-logo" src="assets/img/logos/emtrar.webp" width="2165" height="500" alt="" />
+            <ul class="cover-dots"><li style="--c:#E52C2C"></li><li style="--c:#FBFFDE"></li><li style="--c:#757575"></li></ul>
+          </div>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-kicker reveal">Asesoría jurídica · Identidad corporativa</p>
+              <h3 class="case-title reveal">Emtrar Laboral</h3>
+              <p class="case-lead reveal">El logotipo une un martillo, símbolo de la justicia, con la «E» inicial del nombre: solidez, equidad y autoridad en un solo trazo.</p>
+              <p class="reveal">Alrededor construí la identidad completa: tres versiones del logo, paleta, tipografías, patrones, iconografía, papelería y merchandising, recogidos en un manual de marca.</p>
+            </div>
+            <dl class="case-specs reveal">
+              <div><dt>Color</dt><dd><ul class="swatches"><li><span class="swatch" style="--c:#E52C2C"></span><b>Rojo carmesí</b><code>#E52C2C</code></li><li><span class="swatch" style="--c:#FBFFDE"></span><b>Amarillo pastel</b><code>#FBFFDE</code></li><li><span class="swatch" style="--c:#757575"></span><b>Gris neutro</b><code>#757575</code></li></ul></dd></div>
+              <div><dt>Tipografía</dt><dd class="type-spec"><span class="type-archivo">Archivo</span><span>Revans</span></dd></div>
+              <div><dt>Entregables</dt><dd>Logotipo · Manual de marca · Papelería · Merchandising · Redes sociales</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="cover cover-ethery reveal" role="img" aria-label="Portada de la identidad de Ethery AI">
+            <span class="cover-tag">Automatizaciones IA</span>
+            <span class="cover-tag cover-tag-r">Identidad de marca</span>
+            <div class="ethery-lockup">
+              <div class="ethery-tile"><svg class="ethery-mark" viewBox="0 1.6 26.15 26.6" aria-hidden="true"><path d="M 23.859 1.612 L 2.261 1.612 C 1.007 1.612 0 2.629 0 3.894 L 0 25.916 C 0 27.181 1.007 28.198 2.261 28.198 L 23.859 28.198 C 25.112 28.198 26.119 27.181 26.119 25.916 L 26.119 3.894 C 26.144 2.629 25.112 1.612 23.859 1.612 Z M 17.519 13.962 C 17.519 14.83 16.831 15.525 15.971 15.525 C 15.111 15.525 14.423 14.83 14.423 13.962 C 14.423 13.094 15.111 12.4 15.971 12.4 C 16.831 12.4 17.519 13.094 17.519 13.962 Z M 19.19 23.535 C 18.502 24.726 17.323 25.395 15.898 25.395 L 15.824 25.395 C 13.637 25.395 11.991 23.684 11.991 21.427 C 11.991 21.03 12.04 20.634 12.138 20.262 C 12.212 19.964 12.114 19.642 11.868 19.468 C 11.745 19.369 11.573 19.319 11.426 19.319 C 11.278 19.319 11.155 19.369 11.033 19.443 C 10.345 19.89 9.509 20.138 8.6 20.138 C 6.167 20.138 4.3 18.302 4.3 15.847 C 4.3 13.392 6.167 11.557 8.6 11.557 C 8.846 11.557 9.091 11.582 9.313 11.606 L 9.435 11.606 C 9.681 11.606 9.927 11.482 10.05 11.259 C 10.197 11.011 10.197 10.689 10.025 10.441 C 9.681 9.92 9.485 9.3 9.485 8.63 C 9.485 7.862 9.755 7.118 10.222 6.572 C 10.787 5.902 11.598 5.53 12.507 5.53 L 12.556 5.53 C 13.637 5.53 14.62 6.076 15.136 7.018 C 15.701 8.01 15.701 9.275 15.136 10.267 C 14.595 11.185 13.637 11.755 12.556 11.755 L 12.409 11.755 C 12.114 11.755 11.868 11.929 11.745 12.177 C 11.622 12.45 11.671 12.772 11.868 12.97 C 12.531 13.739 12.9 14.731 12.9 15.822 C 12.9 16.269 12.826 16.715 12.703 17.137 C 12.605 17.434 12.728 17.757 12.949 17.93 C 13.072 18.03 13.244 18.079 13.391 18.079 C 13.514 18.079 13.662 18.054 13.785 17.98 C 14.374 17.633 15.062 17.434 15.799 17.434 L 15.873 17.434 C 17.274 17.434 18.478 18.129 19.166 19.319 C 19.903 20.609 19.903 22.246 19.19 23.535 Z"/></svg></div>
+              <img class="ethery-word" src="assets/img/logos/ethery-wordmark.webp" width="2247" height="500" alt="" />
+            </div>
+            <ul class="cover-dots"><li style="--c:#524593"></li><li style="--c:#E6C4E6"></li><li style="--c:#5F39FE"></li></ul>
+          </div>
+          <div class="case-head">
+            <div class="case-intro">
+              <p class="case-kicker reveal">Automatizaciones IA · Identidad de marca</p>
+              <h3 class="case-title reveal">Ethery AI</h3>
+              <p class="case-lead reveal">Un símbolo de nodos conectados dentro de un icono de app: la idea de agentes que trabajan juntos.</p>
+              <p class="reveal">La identidad de mi agencia de IA: degradado lila a violeta, icono 3D de cristal, mascotas para presentar a los agentes y un kit de piezas para redes sociales y Notion.</p>
+            </div>
+            <dl class="case-specs reveal">
+              <div><dt>Color</dt><dd><ul class="swatches"><li><span class="swatch" style="--c:#524593"></span><b>Índigo</b><code>#524593</code></li><li><span class="swatch" style="--c:#E6C4E6"></span><b>Lila</b><code>#E6C4E6</code></li><li><span class="swatch" style="--c:#5F39FE"></span><b>Violeta</b><code>#5F39FE</code></li></ul></dd></div>
+              <div><dt>Entregables</dt><dd>Logotipo · Icono 3D · Mascotas · Portadas para redes · Kit para Notion</dd></div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRAYECTORIA -->
+    <section class="section" id="trayectoria">
+      <div class="container narrow">
+        <header class="section-head">
+          <p class="eyebrow reveal">Trayectoria</p>
+          <h2 class="section-title reveal" style="--d:.06s">De diseñar logos<br /><span class="dim">a dirigir agencias.</span></h2>
+        </header>
+        <ol class="timeline">
+          <li class="reveal"><span class="tl-when">2016</span><div><h3>Diseño gráfico</h3><p>Empiezo como diseñador gráfico: logos, identidades y piezas para marcas.</p></div></li>
+          <li class="reveal"><span class="tl-when">Vídeo</span><div><h3>Edición de vídeo</h3><p>Paso al vídeo: reels, anuncios y contenido pensado para redes.</p></div></li>
+          <li class="reveal"><span class="tl-when">Web</span><div><h3>Diseño y desarrollo web</h3><p>Diseño y desarrollo webs y dashboards para negocios y marcas personales.</p></div></li>
+          <li class="reveal"><span class="tl-when">Agencias</span><div><h3>Emprendimiento</h3><p>Lanzo Marxcel, Sorix y Ethery AI: marketing, diseño web e inteligencia artificial.</p></div></li>
+          <li class="reveal is-now"><span class="tl-when">Hoy</span><div><h3>Redes sociales que hacen crecer negocios</h3><p>Mi agencia de marketing trabaja las redes de negocios locales y marcas personales.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section class="section about" id="sobre-mi">
+      <div class="container about-grid">
+        <figure class="about-photo reveal">
+          <img src="assets/img/about.webp" width="1200" height="1556" loading="lazy" alt="Ouadih El Aoumari, retrato en blanco y negro" />
+        </figure>
+        <div class="about-copy">
+          <p class="eyebrow reveal">Sobre mí</p>
+          <h2 class="section-title reveal" style="--d:.06s">Hola, soy Ouadih.</h2>
+          <p class="lead reveal" style="--d:.12s">Tengo 25 años, vivo en Málaga y llevo creando desde 2016.</p>
+          <p class="reveal" style="--d:.16s">Empecé diseñando logos, pasé a editar vídeos y a desarrollar webs, y hoy dirijo mis propias agencias de marketing, diseño web e inteligencia artificial.</p>
+          <p class="reveal" style="--d:.2s">Mi trabajo es sencillo de explicar: entender tu negocio y convertir lo que imaginas en una marca, una web o un contenido que funcione de verdad.</p>
+          <dl class="facts reveal" style="--d:.24s">
+            <div><dt>Base</dt><dd>Málaga, España</dd></div>
+            <div><dt>Desde</dt><dd>2016</dd></div>
+            <div><dt>Enfoque</dt><dd>Negocios locales y marcas personales</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact" id="contacto">
+      <div class="spotlight spotlight-soft" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <p class="eyebrow reveal">Contacto</p>
+        <h2 class="contact-title reveal" style="--d:.06s">¿Creamos algo<br /><span class="dim">juntos?</span></h2>
+        <p class="contact-sub reveal" style="--d:.12s">Cuéntame tu idea y vemos cómo hacerla realidad.</p>
+        <div class="hero-actions reveal" style="--d:.18s">
+          <a href="https://wa.me/34677351731?text=Hola%20Ouadih%2C%20he%20visto%20tu%20portfolio%20y%20me%20gustar%C3%ADa%20hablar%20contigo." target="_blank" rel="noopener" class="btn btn-light">Hablemos por WhatsApp <span aria-hidden="true">→</span></a>
+          <a href="#trabajos" class="btn btn-glass">Ver trabajos</a>
+        </div>
+        <p class="contact-phone reveal" style="--d:.24s">WhatsApp · <span>+34 677 35 17 31</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Ouadih El Aoumari · Málaga</span>
+      <span class="footer-dim">Crear es imaginar y convertirlo en realidad.</span>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
