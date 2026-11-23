@@ -3,7 +3,7 @@
 Web estática (HTML + CSS + JS, sin build). Negro, blanco y grises, cristal y difuminados.
 
 ```
-portfolio/
+ouadih-portfolio/
 ├── index.html        contenido de todas las secciones
 ├── styles.css        estilos (variables de color y tipografía arriba del todo)
 ├── main.js           animaciones: entradas, manifiesto, parallax, contadores, filtro
@@ -11,7 +11,8 @@ portfolio/
 ├── vercel.json
 └── assets/img/
     ├── hero.webp, about.webp, og.jpg
-    └── work/*.webp   capturas de las webs y dashboards
+    ├── work/*.webp   capturas de las webs y dashboards
+    └── logos/*.webp  logos en blanco del logofolio
 ```
 
 ## Ver en local
