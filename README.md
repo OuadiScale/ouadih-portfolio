@@ -7,6 +7,7 @@ ouadih-portfolio/
 ├── index.html        contenido de todas las secciones
 ├── styles.css        estilos (variables de color y tipografía arriba del todo)
 ├── main.js           animaciones: entradas, manifiesto, parallax, contadores, filtro
+├── reels.js          vídeos, reproductor y cuentas de clientes
 ├── favicon.svg
 ├── vercel.json
 └── assets/img/
@@ -32,6 +33,14 @@ Abre http://localhost:4321
 
 ## Cómo añadir cosas
 
-- **Un trabajo nuevo:** copia un bloque `<a class="work …">` en la sección `#trabajos`, guarda la captura (1600×1000, WebP) en `assets/img/work/` y pon en `data-type` `web`, `dashboard` o los dos.
+- **Un trabajo nuevo:** copia un bloque `<a class="work …">` en la sección `#webs`, guarda la captura (1600×1000, WebP) en `assets/img/work/` y pon en `data-type` `web`, `dashboard` o los dos.
 - **Logofolio:** guarda el logo en blanco con fondo transparente (WebP o PNG) en `assets/img/logos/` y duplica un `<figure class="logo-tile">` en la sección `#logofolio`.
 - **Contacto:** los botones de "Hablemos" abren WhatsApp (+34 677 35 17 31) con un mensaje ya escrito. El enlace está en `index.html`, busca `wa.me`.
+
+## Portfolio, Reels y cuentas
+
+El enlace `/#trabajos` del CV abre el índice. La navegación a `#reels` y `#cuentas` y sus secciones se muestran únicamente cuando hay contenido en sus listas de `reels.js`. Las listas se pueden actualizar de forma independiente, en orden de aparición.
+
+- Para un Reel, guarda el vídeo vertical (MP4 H.264, audio AAC, inicio rápido) y la portada WebP 9:16 en `assets/reels/`, o utiliza URL HTTPS directas. Añade a `reels` un objeto como `{ title: "Nombre de la pieza", details: "Cliente · Edición", duration: "0:24", poster: "assets/reels/pieza.webp", src: "assets/reels/pieza.mp4" },`. Usa un nombre de archivo nuevo si sustituyes una versión en caché.
+- Para una cuenta, añade a `accounts` un objeto como `{ name: "@cuenta", work: "Edición de Reels", url: "https://www.instagram.com/cuenta/" },`. Especifica el trabajo realizado para cada cliente.
+- Prueba en móvil y escritorio. Comprueba el acceso desde `/#trabajos`, la reproducción, el cierre con Escape y los enlaces a los perfiles.
