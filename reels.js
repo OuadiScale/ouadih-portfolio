@@ -36,32 +36,7 @@
     { title: "Ingresos, inversión y gasto", client: "Fran Delgado", duration: "0:38", poster: "assets/reels/fran-delgado-08.webp", src: "assets/reels/fran-delgado-08.mp4" },
     { title: "Ranking de inversiones", client: "Fran Delgado", duration: "0:41", poster: "assets/reels/fran-delgado-11.webp", src: "assets/reels/fran-delgado-11.mp4" },
   ];
-  const accounts = [
-    { name: "@bodyrollcentroestetico", work: "BodyRoll · Edición de Reels", url: "https://www.instagram.com/bodyrollcentroestetico/" },
-    { name: "@soyfrandelgado", work: "Fran Delgado · Edición de Reels", url: "https://www.instagram.com/soyfrandelgado/" },
-  ];
 
-  const show = id => {
-    document.getElementById(id).hidden = false;
-    document.querySelectorAll('a[href="#' + id + '"]').forEach(link => link.hidden = false);
-  };
-  if (accounts.length) {
-    const list = document.querySelector('.account-list');
-    for (const { name, url, work } of accounts) {
-      const row = document.createElement('a');
-      row.className = 'account reveal';
-      row.href = url;
-      row.target = '_blank';
-      row.rel = 'noopener noreferrer';
-      const handle = document.createElement('strong');
-      handle.textContent = name;
-      const role = document.createElement('span');
-      role.textContent = work;
-      row.append(handle, role);
-      list.append(row);
-    }
-    show('cuentas');
-  }
   if (!reels.length) return;
 
   const grid = document.querySelector('.reel-grid');
@@ -171,5 +146,6 @@
     first.scrollIntoView({ block: 'nearest' });
   });
   filter(filters.firstElementChild, reels);
-  show('reels');
+  document.getElementById('reels').hidden = false;
+  document.querySelectorAll('a[href="#reels"]').forEach(link => link.hidden = false);
 })();

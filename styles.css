@@ -529,12 +529,7 @@ a.brand-card:hover { border-color: var(--line-2); background: rgba(255,255,255,0
 }
 .reel:is(:hover, :focus-visible) .reel-play { color: #000; background: white; }
 .reel-caption { position: absolute; inset: auto 7% 5%; font-size: 13px; line-height: 1.25; color: #ededf1; overflow-wrap: anywhere; text-shadow: 0 1px 5px #0009; }
-.reel-caption strong, .account strong { display: block; color: white; font: 600 clamp(21px, 2vw, 28px)/1.15 var(--font-display); letter-spacing: -.02em; }
-.reel-caption strong { margin-top: 5px; font-size: clamp(18px, 1.8vw, 23px); text-wrap: balance; }
-.account { display: grid; align-items: center; grid-template-columns: 1fr 1fr auto; gap: 12px; padding-block: 24px; border-top: 1px solid var(--line-2); color: var(--fg-2); overflow-wrap: anywhere; }
-.account:last-child { border-bottom: 1px solid var(--line-2); }
-.account::after { content: "↗"; font-size: 24px; transition: transform .25s var(--ease); }
-.account:hover::after { transform: translate(3px,-3px); }
+.reel-caption strong { display: block; margin-top: 5px; color: white; font: 600 clamp(18px, 1.8vw, 23px)/1.15 var(--font-display); letter-spacing: -.02em; text-wrap: balance; }
 @media (min-width: 741px) {
   .solo .reel-grid { grid-template-columns: minmax(0, 340px); }
   .reel-grid:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 340px)); }
@@ -555,8 +550,6 @@ a.brand-card:hover { border-color: var(--line-2); background: rgba(255,255,255,0
   .portfolio-index b { margin-bottom: 8px; }
   .reel-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .solo .reel-grid { grid-template-columns: minmax(0, 340px); justify-content: center; }
-  .account { grid-template-columns: minmax(0,1fr) auto; gap: 6px; font-size: 15px; }
-  .account::after { grid-area: 1 / 2 / span 2; }
 }
 @media (max-width: 540px) {
   .reel-grid { gap: 10px; }
