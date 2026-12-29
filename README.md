@@ -10,6 +10,7 @@ ouadih-portfolio/
 ├── reels.js          vídeos, reproductor y cuentas de clientes
 ├── favicon.svg
 ├── vercel.json
+├── assets/reels/     vídeos verticales MP4 y portadas WebP
 └── assets/img/
     ├── hero.webp, about.webp, og.jpg
     ├── work/*.webp   capturas de las webs y dashboards
@@ -41,6 +42,6 @@ Abre http://localhost:4321
 
 El enlace `/#trabajos` del CV abre el índice. La navegación a `#reels` y `#cuentas` y sus secciones se muestran únicamente cuando hay contenido en sus listas de `reels.js`. Las listas se pueden actualizar de forma independiente, en orden de aparición.
 
-- Para un Reel, guarda el vídeo vertical (MP4 H.264, audio AAC, inicio rápido) y la portada WebP 9:16 en `assets/reels/`, o utiliza URL HTTPS directas. Añade a `reels` un objeto como `{ title: "Nombre de la pieza", details: "Cliente · Edición", duration: "0:24", poster: "assets/reels/pieza.webp", src: "assets/reels/pieza.mp4" },`. Usa un nombre de archivo nuevo si sustituyes una versión en caché.
+- Para un Reel, guarda el vídeo vertical (MP4 H.264, audio AAC, inicio rápido) y la portada WebP 9:16 en `assets/reels/`, o utiliza URL HTTPS directas. Añade a `reels` un objeto como `{ title: "Nombre de la pieza", client: "Nombre del cliente", duration: "0:24", poster: "assets/reels/pieza.webp", src: "assets/reels/pieza.mp4" },`. El filtro agrupa automáticamente las piezas por el nombre del cliente y la galería muestra ocho por tanda. Usa un nombre de archivo nuevo si sustituyes una versión en caché.
 - Para una cuenta, añade a `accounts` un objeto como `{ name: "@cuenta", work: "Edición de Reels", url: "https://www.instagram.com/cuenta/" },`. Especifica el trabajo realizado para cada cliente.
 - Prueba en móvil y escritorio. Comprueba el acceso desde `/#trabajos`, la reproducción, el cierre con Escape y los enlaces a los perfiles.

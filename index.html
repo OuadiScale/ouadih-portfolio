@@ -225,19 +225,24 @@
         <header class="section-head reveal">
           <p class="eyebrow">Vídeo para redes sociales</p>
           <h2 class="section-title" id="reel-heading">Reels <span class="dim">editados.</span></h2>
+          <div class="reel-filters" role="group" aria-label="Filtrar Reels por cliente"></div>
         </header>
-        <div class="reel-grid"></div>
+        <div class="reel-grid" id="reel-grid"></div>
+        <div class="reel-actions">
+          <span role="status" id="reel-count"></span>
+          <button type="button" class="btn btn-glass" aria-controls="reel-grid" id="reel-more">Ver más Reels</button>
+        </div>
       </div>
     </section>
 
     <template id="reel-template">
-      <button type="button" class="reel reveal" aria-haspopup="dialog">
+      <button type="button" class="reel" aria-haspopup="dialog">
         <img loading="lazy" width="540" height="960" alt="" />
         <span class="reel-duration glass"></span>
         <span class="reel-play glass" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.7a1 1 0 0 1 1.53-.85l11.5 7.3a1 1 0 0 1 0 1.7l-11.5 7.3A1 1 0 0 1 7 19.3Z"/></svg>
         </span>
-        <span class="reel-caption"><strong></strong><span></span></span>
+        <span class="reel-caption"><span></span><strong></strong></span>
       </button>
     </template>
     <dialog id="player" aria-labelledby="player-title">
